@@ -15,6 +15,7 @@ Documentación **en castellano**, orientada al trabajo de analistas SOC L1, L2 y
 ## Itinerario recomendado
 1. [Fundamentos y flujo](00-Fundamentos/01-Arquitectura-y-flujo.md)
 2. [Datasets, presets y XDM](00-Fundamentos/02-Datasets-Presets-y-XDM.md)
+   - [Ejemplo técnico de una Data Model Rule](00-Fundamentos/06-Data-Model-Rules-ejemplo-practico.md)
 3. [De evento a caso](00-Fundamentos/03-Alertas-Issues-y-Cases.md)
 4. [Introducción a XQL](01-XQL/01-Introduccion-XQL.md)
 5. [Filtros y operadores](01-XQL/02-Filtros-y-operadores.md)
