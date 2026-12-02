@@ -55,4 +55,6 @@ Observa qué campos aparecen realmente. Construye filtros solo con nombres compr
 ## Riesgos
 Un campo vacío no demuestra ausencia de actividad. Puede indicar ingesta incompleta, evento sin atributo o parser no mapeado.
 
+**Siguiente lectura práctica:** [Ejemplo comentado de una Data Model Rule](06-Data-Model-Rules-ejemplo-practico.md).
+
 **Relacionadas:** [Introducción XQL](../01-XQL/01-Introduccion-XQL.md) · [JOIN](../01-XQL/04-JOIN-entre-datasets.md).
